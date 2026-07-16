@@ -16,7 +16,7 @@ const PORT = 3000;
 const JWT_SECRET = process.env.JWT_SECRET || "meshaid-emergency-response-secure-token-123456";
 
 // Ensure database file exists
-const DB_FILE = path.join(process.cwd(), "db.json");
+const DB_FILE = process.env.DATABASE_FILE || path.join(process.cwd(), "db.json");
 
 interface LocalDatabase {
   users: any[];
