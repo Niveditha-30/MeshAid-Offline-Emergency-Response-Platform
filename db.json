@@ -1,0 +1,116 @@
+{
+  "users": [],
+  "sosReports": [
+    {
+      "id": "sos_k4sjtsbnp",
+      "userId": "system",
+      "name": "Sarah Jenkins",
+      "phone": "+91 91102 39011",
+      "type": "Flooding / Trap",
+      "gps": {
+        "lat": 12.978,
+        "lng": 77.592
+      },
+      "time": "2026-07-16T13:24:54.323Z",
+      "battery": 18,
+      "description": "Water level rising in basement near Cubbon Park. Power is out, battery critically low.",
+      "photo": "",
+      "voice": "",
+      "severity": 5,
+      "priority": "MEDIUM",
+      "summary": "Standard Emergency Incident reported.",
+      "status": "PENDING"
+    },
+    {
+      "id": "sos_qctkssbk8",
+      "userId": "system",
+      "name": "Marcus Aurelius",
+      "phone": "+91 98450 10299",
+      "type": "Medical Emergency",
+      "gps": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      "time": "2026-07-16T14:24:54.322Z",
+      "battery": 45,
+      "description": "Severe respiratory distress near Kanteerava Stadium. Requires immediate oxygen assistance.",
+      "photo": "",
+      "voice": "",
+      "severity": 8,
+      "priority": "HIGH",
+      "summary": "Standard Emergency Incident reported.",
+      "status": "PENDING"
+    }
+  ],
+  "medicalProfiles": {},
+  "resources": [
+    {
+      "id": "res_z9vjngku9",
+      "userId": "system",
+      "type": "Charging Station",
+      "name": "Solar Generator Charging Station",
+      "description": "Charging station with multi-tip cables running on solar battery power at Kanteerava Stadium.",
+      "gps": {
+        "lat": 12.9695,
+        "lng": 77.5975
+      },
+      "quantity": "8 Slots",
+      "contact": "+91 90030 18800",
+      "time": "2026-07-16T16:32:43.705Z"
+    },
+    {
+      "id": "res_b46emdvh2",
+      "userId": "system",
+      "type": "Medicine",
+      "name": "First Aid Kit & Splints",
+      "description": "Basic medical supplies, band-aids, trauma dressings, and simple pain relievers available at Victoria Hospital Depot.",
+      "gps": {
+        "lat": 12.9701,
+        "lng": 77.588
+      },
+      "quantity": "15 Kits",
+      "contact": "+91 94440 12200",
+      "time": "2026-07-16T16:32:43.539Z"
+    },
+    {
+      "id": "res_loj1ggyis",
+      "userId": "system",
+      "type": "Water",
+      "name": "Drinking Water Tanker",
+      "description": "5000 Liters of purified drinking water available at Cubbon Park Central Depot.",
+      "gps": {
+        "lat": 12.974,
+        "lng": 77.591
+      },
+      "quantity": "Plenty",
+      "contact": "+91 98401 20100",
+      "time": "2026-07-16T16:32:43.303Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert_1",
+      "title": "Severe Waterlogging on Outer Ring Road",
+      "category": "Flood Warning",
+      "severity": "HIGH",
+      "description": "Outer Ring Road (ORR) near Silk Board and HSR Layout has severe waterlogging. Traffic is diverted. Avoid this route.",
+      "area": "ORR Silk Board, Bengaluru",
+      "time": "2026-07-16T15:27:00.000Z",
+      "source": "Bengaluru Traffic Police"
+    }
+  ],
+  "missingPersons": [
+    {
+      "id": "miss_1",
+      "name": "Aarav Sharma",
+      "age": 24,
+      "lastSeen": "Majestic Metro Station Gate A, Bengaluru",
+      "description": "Wearing a red jacket, blue jeans, black shoes. Height 5'9\", slim build, last seen boarding metro towards Indiranagar.",
+      "contactNumber": "+91 98765 43210",
+      "photo": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Crect width='200' height='200' fill='%231e293b'/%3E%3Ccircle cx='100' cy='80' r='40' fill='%23ef4444'/%3E%3Cpath d='M40 160c0-30 25-50 60-50s60 20 60 50v10H40v-10z' fill='%23ef4444'/%3E%3C/svg%3E",
+      "status": "MISSING",
+      "time": "2026-07-16T15:27:00.000Z"
+    }
+  ],
+  "notes": {}
+}

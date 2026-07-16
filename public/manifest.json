@@ -1,0 +1,17 @@
+{
+  "short_name": "MeshAid",
+  "name": "MeshAid – Offline Emergency Response Platform",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%230f172a'/%3E%3Cpath d='M256 90c-91.68 0-166 74.32-166 166s74.32 166 166 166 166-74.32 166-166S347.68 90 256 90zm60 181h-45v45c0 8.28-6.72 15-15 15s-15-6.72-15-15v-45h-45c-8.28 0-15-6.72-15-15s6.72-15 15-15h45v-45c0-8.28 6.72-15 15-15s15 6.72 15 15v45h45c8.28 0 15 6.72 15 15s-6.72 15-15 15z' fill='%23ef4444'/%3E%3C/svg%3E",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#dc2626",
+  "display": "standalone",
+  "orientation": "portrait"
+}

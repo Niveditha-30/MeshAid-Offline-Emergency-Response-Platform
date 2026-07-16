@@ -1,0 +1,6 @@
+{
+  "name": "MeshAid",
+  "description": "Offline-first emergency response platform featuring offline caching, SOS synchronization, medical profiles, OpenStreetMap caching, resource sharing, and severity prediction.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
